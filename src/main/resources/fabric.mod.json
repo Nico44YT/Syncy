@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "syncy",
+  "version": "${version}",
+  "name": "Syncy",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "GPL-3.0",
+  "icon": "assets/syncy/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "preLaunch": [
+      "nico.syncy.SyncyPreLaunch"
+    ]
+  },
+  "mixins": [
+    "syncy.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
